@@ -23,6 +23,8 @@ def run():
     makedirs("/output", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write(text)
+    with open(OUT, encoding="utf-8") as handle:
+        assert handle.read() == TEXT
 
 
 if __name__ == "__main__":
